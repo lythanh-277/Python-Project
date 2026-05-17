@@ -1,0 +1,16 @@
+# Bỏ qua môi trường ảo (Cục tạ nặng nhất)
+env/
+venv/
+__pycache__/
+
+# Bỏ qua dữ liệu thô và video nặng
+extracted_data/
+dataset_vsl/
+dataset_20_words/
+*.mp4
+*.avi
+*.zip
+
+# Bỏ qua các file rác của hệ điều hành
+.DS_Store
+Thumbs.db

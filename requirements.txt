@@ -1,0 +1,7 @@
+opencv-python==4.13.0.92
+opencv-contrib-python==4.13.0.92
+mediapipe==0.10.13
+numpy==2.4.4
+protobuf==4.25.9
+matplotlib>=3.10.0
+scipy>=1.17.0

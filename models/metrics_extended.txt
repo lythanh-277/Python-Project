@@ -1,0 +1,47 @@
+══════════════════════════════════════════════════════════════════════
+EXTENDED LSTM TRAINING - FINAL METRICS REPORT
+══════════════════════════════════════════════════════════════════════
+
+MODEL CONFIGURATION:
+  Target Vocabulary: 27 classes
+  Architecture: LSTM(128) → LSTM(128) → Dense(128) → Dense(15)
+  Regularization: Dropout(0.3) + BatchNormalization
+
+TRAINING CONFIGURATION:
+  Epochs: 50
+  Batch Size: 32
+  Learning Rate: 0.001
+  Early Stopping Patience: 15
+
+EVALUATION METRICS:
+  Accuracy: 0.2955
+  Macro F1-Score: 0.2277
+
+TARGET CLASSES:
+   0: accept
+   1: after
+   2: afternoon
+   3: again
+   4: all
+   5: always
+   6: around
+   7: ask
+   8: back
+   9: bad
+  10: because
+  11: before
+  12: believe
+  13: best
+  14: better
+  15: between
+  16: black
+  17: blue
+  18: bring
+  19: brother
+  20: busy
+  21: but
+  22: call
+  23: can
+  24: change
+  25: come
+  26: day
